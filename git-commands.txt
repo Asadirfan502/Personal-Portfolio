@@ -1,0 +1,16 @@
+1. Only 1 time in new folder - git clone https://github.com/Asadirfan502/Personal-Portfolio.git
+
+2. when file changed or created:
+
+git add .
+git add <specific file>
+
+3. git commit -m "<Message>"
+
+4. git push origin main
+git push origin <branch-name>
+
+5. to check for changed files
+git status
+
+
