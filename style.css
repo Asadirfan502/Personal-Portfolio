@@ -1,0 +1,197 @@
+/* Simple portfolio styling */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background: #111827;
+  color: #f3f4f6;
+  line-height: 1.6;
+}
+
+header {
+  background: #0b1220;
+  border-bottom: 1px solid #263449;
+  position: sticky;
+  top: 0;
+}
+
+.navbar {
+  max-width: 1000px;
+  margin: auto;
+  padding: 18px 24px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.logo {
+  color: white;
+  font-size: 24px;
+  font-weight: bold;
+  text-decoration: none;
+}
+
+.logo span {
+  color: #60a5fa;
+}
+
+.nav-links {
+  display: flex;
+  gap: 20px;
+  list-style: none;
+}
+
+.nav-links a {
+  color: #d1d5db;
+  text-decoration: none;
+  font-size: 14px;
+}
+
+.nav-links a:hover {
+  color: #60a5fa;
+}
+
+.hero {
+  max-width: 1000px;
+  margin: auto;
+  padding: 110px 24px 100px;
+}
+
+.small-heading {
+  color: #60a5fa;
+  font-size: 13px;
+  letter-spacing: 2px;
+  margin-bottom: 15px;
+}
+
+.hero h1 {
+  font-size: clamp(36px, 6vw, 56px);
+  margin-bottom: 8px;
+}
+
+.hero h2 {
+  color: #60a5fa;
+  font-size: 23px;
+  font-weight: normal;
+  margin-bottom: 18px;
+}
+
+.intro {
+  max-width: 600px;
+  color: #cbd5e1;
+  margin-bottom: 25px;
+}
+
+.button {
+  display: inline-block;
+  background: #2563eb;
+  color: white;
+  padding: 10px 18px;
+  border-radius: 5px;
+  text-decoration: none;
+}
+
+.button:hover {
+  background: #1d4ed8;
+}
+
+.section {
+  max-width: 1000px;
+  margin: auto;
+  padding: 65px 24px;
+  border-top: 1px solid #263449;
+}
+
+.section h2 {
+  color: #60a5fa;
+  font-size: 28px;
+  margin-bottom: 20px;
+}
+
+.section h3 {
+  font-size: 18px;
+  margin-bottom: 7px;
+}
+
+.section p {
+  color: #cbd5e1;
+}
+
+.simple-card {
+  background: #1f2937;
+  border: 1px solid #374151;
+  border-radius: 7px;
+  padding: 18px;
+  margin: 12px 0;
+}
+
+.tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-top: 12px;
+}
+
+.tags span {
+  background: #1f2937;
+  border: 1px solid #374151;
+  color: #dbeafe;
+  padding: 7px 12px;
+  border-radius: 5px;
+  font-size: 14px;
+}
+
+.subheading {
+  margin-top: 28px;
+}
+
+.project-list {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 12px;
+}
+
+#contact a {
+  color: #93c5fd;
+}
+
+#contact p {
+  margin: 8px 0;
+}
+
+footer {
+  text-align: center;
+  padding: 22px;
+  background: #0b1220;
+  color: #9ca3af;
+  font-size: 14px;
+}
+
+@media (max-width: 700px) {
+  .navbar {
+    flex-direction: column;
+    gap: 12px;
+  }
+
+  .nav-links {
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 12px 16px;
+  }
+
+  .hero {
+    padding-top: 75px;
+  }
+
+  .project-list {
+    grid-template-columns: 1fr;
+  }
+}
